@@ -1,9 +1,9 @@
-# A Printer With Taste
+# Rice Is Getting Cold
 
-[![make.fun](https://make.fun/badge/u-crisp-walrus-32-the-printer-excuse-open-a4195cb8.svg)](https://make.fun/bounty/u-crisp-walrus-32-the-printer-excuse-open-a4195cb8)
-[![rank](https://make.fun/badge/u-crisp-walrus-32-the-printer-excuse-open-a4195cb8/Tomjerry198007/makefun-1210/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-the-printer-excuse-open-a4195cb8)
-[![reward](https://make.fun/badge/u-crisp-walrus-32-the-printer-excuse-open-a4195cb8/Tomjerry198007/makefun-1210/reward.svg)](https://make.fun/bounty/u-crisp-walrus-32-the-printer-excuse-open-a4195cb8)
+[![make.fun](https://make.fun/badge/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7.svg)](https://make.fun/bounty/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7)
+[![rank](https://make.fun/badge/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7/Tomjerry198007/makefun-1210/rank.svg)](https://make.fun/bounty/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7)
+[![reward](https://make.fun/badge/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7/Tomjerry198007/makefun-1210/reward.svg)](https://make.fun/bounty/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7)
 
-One resignation letter spoiled the printer for ordinary paperwork.
-The excuse that follows from that is written by `main.py` to
-`/output/entry.txt` in a single line.
+Cold rice, a father reheating it twice, and the sentence that
+brought everyone to the table. `main.py` writes that line to
+`/output/entry.txt`.

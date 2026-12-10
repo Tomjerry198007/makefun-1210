@@ -1,26 +1,25 @@
-"""Why the office printer now has editorial standards."""
+"""The household line that ended every argument at dinner."""
 
 from pathlib import Path
 
-CAUSE = (
-    "It printed my resignation letter once, "
-    "got attached to the drama, "
+CALL = (
+    "'Eat first, argue later — the rice is getting cold, "
 )
-EFFECT = (
-    "and now refuses anything less emotional "
-    "than a payslip."
+EVIDENCE = (
+    "and your father already reheated it twice "
+    "pretending he wasn't waiting for you.'"
 )
 
 
-def printer_excuse() -> str:
-    # Not a jam, not toner: the machine simply developed taste.
-    return "".join((CAUSE, EFFECT))
+def moms_line() -> str:
+    # The reheated rice says what nobody at the table says out loud.
+    return "".join((CALL, EVIDENCE))
 
 
 def main() -> None:
-    place = Path("/output/entry.txt")
-    place.parent.mkdir(parents=True, exist_ok=True)
-    place.write_text(printer_excuse(), encoding="utf-8")
+    spot = Path("/output/entry.txt")
+    spot.parent.mkdir(parents=True, exist_ok=True)
+    spot.write_text(moms_line(), encoding="utf-8")
 
 
 if __name__ == "__main__":
