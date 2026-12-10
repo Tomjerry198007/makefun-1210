@@ -1,26 +1,26 @@
-"""Picking a side in the agents-versus-humans shipping debate."""
+"""A dinner-table timeout, reported like a server would."""
 
 from pathlib import Path
 
-VERDICT = (
-    "By the end of 2027 agents will ship better apps, because they can "
-    "run a thousand device tests overnight "
+ALERT = (
+    "Error 408: Grandma's soup timed out after the third 'eat more' "
+    "— request received, "
 )
-CONTRAST = (
-    "while humans still argue in the standup "
-    "about whose phone to borrow."
+DETAIL = (
+    "stomach capacity exceeded, "
+    "no retry permitted until dessert."
 )
 
 
-def chosen_side() -> str:
-    # No fence-sitting: overnight test coverage is the deciding evidence.
-    return "".join((VERDICT, CONTRAST))
+def dinner_alert() -> str:
+    # Code 408 fits: the kitchen waited, the stomach never responded.
+    return "".join((ALERT, DETAIL))
 
 
 def main() -> None:
-    target = Path("/output/entry.txt")
-    target.parent.mkdir(parents=True, exist_ok=True)
-    target.write_text(chosen_side(), encoding="utf-8")
+    output = Path("/output/entry.txt")
+    output.parent.mkdir(parents=True, exist_ok=True)
+    output.write_text(dinner_alert(), encoding="utf-8")
 
 
 if __name__ == "__main__":
