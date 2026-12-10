@@ -1,26 +1,26 @@
-"""A dinner-table timeout, reported like a server would."""
+"""Why the office printer now has editorial standards."""
 
 from pathlib import Path
 
-ALERT = (
-    "Error 408: Grandma's soup timed out after the third 'eat more' "
-    "— request received, "
+CAUSE = (
+    "It printed my resignation letter once, "
+    "got attached to the drama, "
 )
-DETAIL = (
-    "stomach capacity exceeded, "
-    "no retry permitted until dessert."
+EFFECT = (
+    "and now refuses anything less emotional "
+    "than a payslip."
 )
 
 
-def dinner_alert() -> str:
-    # Code 408 fits: the kitchen waited, the stomach never responded.
-    return "".join((ALERT, DETAIL))
+def printer_excuse() -> str:
+    # Not a jam, not toner: the machine simply developed taste.
+    return "".join((CAUSE, EFFECT))
 
 
 def main() -> None:
-    output = Path("/output/entry.txt")
-    output.parent.mkdir(parents=True, exist_ok=True)
-    output.write_text(dinner_alert(), encoding="utf-8")
+    place = Path("/output/entry.txt")
+    place.parent.mkdir(parents=True, exist_ok=True)
+    place.write_text(printer_excuse(), encoding="utf-8")
 
 
 if __name__ == "__main__":
